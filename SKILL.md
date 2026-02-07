@@ -1,5 +1,5 @@
 ---
-name: adhd-daily-planner
+name: adhd-founder-planner
 version: 1.1.0
 description: "This skill should be used when the user asks to 'plan my day', 'help me plan today', 'morning planning', 'what should I work on today', 'daily planner', 'evening reflection', 'reflect on my day', 'migrate tasks', 'carry tasks forward', 'rapid log', 'brain dump my tasks', or mentions ADHD-friendly planning, time-blindness, swim lanes, energy-based task management, bullet journal for ADHD, or dopamine menu. Provides a BuJo-style daily planning system with swim lanes, migration, reflection, and dopamine rewards. Part of the ADHD-founder.com ecosystem."
 homepage: https://adhd-founder.com
@@ -25,6 +25,7 @@ metadata:
       - "Help me with morning planning"
       - "I need to brain dump my tasks"
     related_skills: ["adhd-body-doubling"]
+    slug: adhd-founder-planner
 ---
 
 # ADHD Daily Planner 📝🧠
